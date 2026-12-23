@@ -13,11 +13,11 @@
 
 - 🌱 I’m currently learning **Compiler, JIT and garbage collection**
 
-- 👯 I’m looking to collaborate on [hNetwork](https://hnetwork.ranzeplay.space/)
+- 👯 I’m looking to collaborate on [**The Arc Programming Language**](https://github.com/Ranzeplay/arc)
 
 - 🤝 I’m looking for help with [**The Arc Programming Language**](https://github.com/Ranzeplay/arc)
 
-- 👨‍💻 All of my projects are available at [https://ranzeplay.space/projects](https://ranzeplay.space/projects)
+- 👨‍💻 All of my projects are available **here**, in my GitHub profile.
 
 - 📝 I regularly write articles on [https://ranzeplay.space](https://ranzeplay.space)
 
